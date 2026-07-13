@@ -1,0 +1,33 @@
+{
+  "candidateId": "b81c70ac-7af1-4115-a932-ed0b65def1b7",
+  "projectId": "brand-layer-0-labs-an-468284",
+  "runId": "6c1309d6-96bd-40d0-b0ac-ef2dd369591c",
+  "conversationId": "dd9a0678-c3da-40d2-980f-4af0a9c3a178",
+  "provenance": {
+    "summary": "Detected from DESIGN.md, README.md, SKILL.md after a successful run.",
+    "detectedAt": 1783927679942
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "DESIGN.md",
+      "label": "DESIGN.md",
+      "size": 8676,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 3543,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 3046,
+      "copied": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "layer-0-labs.-an-mriwjq4q",
+  "title": "Layer 0 Labs. An",
+  "version": "0.1.0",
+  "description": "--- name: \"Layer 0 Labs. An\" category: Brands surface: web colors: canvas-white: \"#ffffff\" panel: \"#f6f7f9\" ink: \"#0e1116\" slate: \"#4a5160\" hairline: \"#e3e6ec\" solder-copper: \"#c97b2b\" signal-turquoise: \"#14b8a6\" ---",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
